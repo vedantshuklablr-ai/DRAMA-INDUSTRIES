@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #08090c;
+  --foreground: #f0f2f5;
+  --card-bg: #12141c;
+  --electric: #00d2ff;
+  --electric-glow: rgba(0, 210, 255, 0.45);
+  --red-accent: #e50914;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Custom scrollbars for streaming carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom subtle scrollbar for content areas */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0f15;
+}
+::-webkit-scrollbar-thumb {
+  background: #252a3b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00d2ff;
+}
+
+/* Smart TV Mode Enhancements */
+.tv-mode-active {
+  font-size: 1.15rem;
+}
+
+.tv-mode-active button:focus,
+.tv-mode-active a:focus,
+.tv-mode-active [tabindex]:focus,
+.tv-mode-active input:focus {
+  outline: 4px solid #00d2ff !important;
+  outline-offset: 4px !important;
+  box-shadow: 0 0 30px rgba(0, 210, 255, 0.8) !important;
+  transform: scale(1.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  z-index: 50;
+}
+
+/* Glowing text effects */
+.glow-text-blue {
+  text-shadow: 0 0 16px rgba(0, 210, 255, 0.6);
+}
+
+.glow-text-red {
+  text-shadow: 0 0 16px rgba(229, 9, 20, 0.6);
+}
+
+/* Cinematic backdrop gradient mask */
+.hero-gradient-mask {
+  background: linear-gradient(
+    to bottom,
+    rgba(8, 9, 12, 0.1) 0%,
+    rgba(8, 9, 12, 0.7) 65%,
+    rgba(8, 9, 12, 1) 100%
+  );
+}
+
+.hero-side-gradient {
+  background: linear-gradient(
+    to right,
+    rgba(8, 9, 12, 0.95) 0%,
+    rgba(8, 9, 12, 0.6) 40%,
+    rgba(8, 9, 12, 0) 100%
+  );
+}
